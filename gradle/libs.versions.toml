@@ -36,7 +36,7 @@ materialIcons = "1.7.8"
 reorderable = "3.1.0"
 
 # CameraX
-cameraCore = "1.6.2"
+cameraCore = "1.7.0"
 
 # Coil (image loading)
 coil = "3.6.3"
